@@ -169,4 +169,4 @@ cqrlog-tui/
 
 GPL-2.0-or-later — same as CQRLOG.
 
-73 de cqrlog-tui!
+73 de NQ8J
