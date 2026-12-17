@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cqrlog-tui"
+version = "0.3.0"
+description = "Full-screen terminal UI companion for CQRLOG amateur radio logger"
+readme = "README.md"
+license = {text = "GPL-2.0-or-later"}
+requires-python = ">=3.9"
+dependencies = [
+    "mysql-connector-python>=8.0",
+]
+
+[project.scripts]
+cqrt = "cqrmod.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["cqrmod*"]
