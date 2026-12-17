@@ -2,7 +2,7 @@
 
 A full-screen terminal UI companion for [CQRLOG](https://www.cqrlog.com/), the Linux amateur radio logging program. Runs entirely in your terminal — no browser needed, no CQRLOG running needed.
 
-![cqrlog-tui screenshot](screenshot.png)
+![cqrlog-tui screenshot](screenshot2.png)
 
 **cqrlog-tui** connects directly to the same MariaDB database that CQRLOG uses, and can start the database on its own. QSOs entered through the TUI are immediately visible in CQRLOG when you open it, and vice versa.
 
